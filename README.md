@@ -1,3 +1,43 @@
+# Eduardo de Toledo Dias
+
+**Data & BI Developer | Python · SQL · Power BI · API Integration · Automation**
+
+I build practical data solutions that help businesses turn raw information into actionable insights, automate repetitive work and monitor operational performance.
+
+I am a Computer Science student with professional experience in Power BI dashboard maintenance, data-source migration, KPI validation and technical documentation.
+
+[View my portfolio](https://dudxzz-25.github.io/portfolio-web/) · [LinkedIn](https://www.linkedin.com/in/eduardo-de-toledo-dias-880b9834b/) · [Email](mailto:dujulu25@gmail.com)
+
+## How I can help your business
+
+- Business intelligence: interactive dashboards, KPIs, DAX and Power Query.
+- Data engineering: ETL pipelines, SQL databases, dimensional modeling and data quality.
+- API integration and workflow automation: Python, REST APIs and reporting workflows.
+- Predictive analytics: demand forecasting, customer segmentation and operational risk analysis.
+- Custom software: data-driven web applications and business tools.
+
+## Selected case studies
+
+| Project | Business application |
+|---|---|
+| [LogiSense AI](https://github.com/dudxzz-25/logisense-ai) | Logistics KPIs, REST API and delivery-delay risk prediction using 12,000 synthetic deliveries |
+| [Retail Sales Analytics](https://github.com/dudxzz-25/retail-sales-analytics-powerbi) | Power BI executive reporting, profitability, customer insights and sales targets |
+| [DataFlow Analytics](https://github.com/dudxzz-25/dataflow-analytics) | Automated data cleaning, validation and SQL loading |
+| [E-commerce Data Warehouse](https://github.com/dudxzz-25/ecommerce-datawarehouse) | Dimensional modeling and analytics-ready sales data |
+| [Lighthouse Nautical Analytics](https://github.com/dudxzz-25/lighthouse-nautical-analytics) | Technical challenge covering PostgreSQL, forecasting and recommendations |
+| [DemandForecast AI](https://github.com/dudxzz-25/demandforecast-ai) | Product demand forecasting and baseline comparison |
+| [Customer Intelligence](https://github.com/dudxzz-25/customer-intelligence) | RFM analysis and customer segmentation |
+
+Additional projects: [FraudShield](https://github.com/dudxzz-25/fraudshield), [AI Recruiter](https://github.com/dudxzz-25/ai-recruiter), [DevTrack](https://github.com/dudxzz-25/devtrack), [FinControl Java](https://github.com/dudxzz-25/fincontrol-java), and [MiniDB C](https://github.com/dudxzz-25/minidb-c).
+
+**Available for remote freelance projects and collaboration.** Based in São Paulo, Brazil. Portfolio projects are demonstrations; they are not claims of client deployments or guaranteed business outcomes.
+
+[Leia a documentação em português](#português-brasil)
+
+---
+
+## Português (Brasil)
+
 <div align="center">
 
 # Eduardo de Toledo Dias
@@ -28,7 +68,7 @@ Sou estudante de **Ciência da Computação** com direcionamento para **Análise
 
 Desenvolvo projetos end-to-end envolvendo preparação e qualidade de dados, consultas SQL, ETL, modelagem dimensional, dashboards, APIs e Machine Learning. Gosto de conectar a parte técnica ao problema de negócio, transformando dados brutos em informações claras e úteis para tomada de decisão.
 
-Atualmente também atuo em ambiente administrativo, experiência que fortalece minha **organização, comunicação, atenção aos detalhes, responsabilidade e gestão de prioridades**.
+Atuo profissionalmente com Power BI, incluindo manutenção de dashboards, migração de fontes de dados, validação de indicadores e documentação técnica. Minha experiência administrativa também fortalece a comunicação, a organização e a gestão de prioridades.
 
 🎯 **Objetivo profissional:** oportunidades como **Analista de Dados Jr, Data Analyst, BI Analyst Jr ou Estágio em Dados**.
 
