@@ -28,7 +28,7 @@ Sou estudante de **Ciência da Computação** com direcionamento para **Análise
 
 Desenvolvo projetos end-to-end envolvendo preparação e qualidade de dados, consultas SQL, ETL, modelagem dimensional, dashboards, APIs e Machine Learning. Gosto de conectar a parte técnica ao problema de negócio, transformando dados brutos em informações claras e úteis para tomada de decisão.
 
-Atualmente também atuo em ambiente administrativo, experiência que fortalece minha **organização, comunicação, atenção aos detalhes, responsabilidade e gestão de prioridades**.
+Atuo profissionalmente com Power BI, incluindo manutenção de dashboards, migração de fontes de dados, validação de indicadores e documentação técnica. Minha experiência administrativa também fortalece a comunicação, a organização e a gestão de prioridades.
 
 🎯 **Objetivo profissional:** oportunidades como **Analista de Dados Jr, Data Analyst, BI Analyst Jr ou Estágio em Dados**.
 
@@ -104,7 +104,7 @@ Validação dos resultados
 Comunicação clara dos insights
 ```
 
-Além do resultado final, procuro documentar **decisões técnicas, limitações, métricas, estrutura do projeto e formas de reprodução**.
+Além do resultado final, procuro documentar **decisões técnicas, limitações, métricas, estrutura do projeto e formas de reprodução**. Priorizo qualidade de dados, validações, manutenção e segurança proporcional ao contexto. Os projetos demonstrativos não devem ser tratados como sistemas prontos para produção.
 
 ---
 
