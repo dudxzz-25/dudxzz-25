@@ -144,7 +144,7 @@ Validação dos resultados
 Comunicação clara dos insights
 ```
 
-Além do resultado final, procuro documentar **decisões técnicas, limitações, métricas, estrutura do projeto e formas de reprodução**.
+Além do resultado final, procuro documentar **decisões técnicas, limitações, métricas, estrutura do projeto e formas de reprodução**. Priorizo qualidade de dados, validações, manutenção e segurança proporcional ao contexto. Os projetos demonstrativos não devem ser tratados como sistemas prontos para produção.
 
 ---
 
